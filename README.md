@@ -1,5 +1,7 @@
 # College Document Automation System
 
+**Live Deployment:** [https://campus-doc-automation-system.vercel.app](https://campus-doc-automation-system.vercel.app)
+
 A full-stack web application designed to automate the creation of official college documents (Circulars, Proposals, and Event Reports) using predefined Word templates (`.docx`).
 
 ## 🚀 Features
@@ -29,7 +31,7 @@ A full-stack web application designed to automate the creation of official colle
 ## 📂 Project Structure
 
 ```text
-clg_hackthon/
+campusdoc-automation-system/
 ├── backend/
 │   ├── app/
 │   │   ├── routers/       # API endpoints (Auth, Documents)
@@ -96,3 +98,8 @@ The system expects `.docx` files in `backend/app/templates/` with Jinja2-style p
 
 ---
 Developed for College Staff Productivity.
+
+
+## License
+
+Licensed under the [MIT License](./LICENSE).
